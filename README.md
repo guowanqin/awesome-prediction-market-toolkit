@@ -9,15 +9,15 @@ Maintained by Tal Shmuel Harel: [X](https://x.com/TalHarelTal) · [LinkedIn](htt
 
 A working list of tools for trading, tracking, researching, and financing positions on prediction markets (Polymarket, Kalshi, and others). Each entry covers what it does, what it's best for, who's behind it (where that's actually public), pricing, and phase. Entries are added as they're found. Nothing here is guaranteed to be maintained by its creators, so vet anything you connect a wallet to.
 
-Every tool here gets reviewed monthly to catch dead links, pulled products, and anything that's gone quiet. Flag anything we've missed and we'll get to it.
+Entries are re-checked on a rolling basis, oldest first, to catch dead links, pulled products, and anything that's gone quiet. Each one shows the month it was last reviewed. Flag anything we've missed and we'll get to it.
 
 If this list saves you some digging, a ⭐ on the repo helps more people find it (no pressure either way, the list stays free and open regardless).
 
 ## 📊 At a Glance
 
-| Tools | Categories | Contributors | GitHub views (Sep-Oct) |
+| Tools | Categories | Contributors | GitHub views (Oct-Nov) |
 |---|---|---|---|
-| 77 (+9 since last update) | 8 | 37 (+8 since last update) | 1,059 |
+| 79 (+3 since last update) | 8 | 39 (+2 since last update) | 1,274 |
 
 *Updated on the 1st and 15th of every month.*
 
@@ -25,10 +25,10 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 | Category | What it covers | Tools |
 |---|---|---|
-| [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 7 |
+| [🌐 Cross-Platform Odds Aggregators](#cross-platform-odds-aggregators) | compare odds and volume across platforms at once. | 8 |
 | [🤖 Trade Copying & Automation](#trade-copying--automation) | mirror or auto-copy other traders' positions. | 7 |
 | [⚡ Trading Terminals & Execution](#trading-terminals--execution) | place and manage trades across venues from one interface. | 12 |
-| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 4 |
+| [📡 Signal & Fair-Value](#signal--fair-value) | spot mispriced markets and model-vs-market gaps. | 5 |
 | [🔍 Wallet & Trader Analytics](#wallet--trader-analytics) | research other traders' wallets and track records. | 16 |
 | [🐋 Alerts & Whale Monitoring](#alerts--whale-monitoring) | get pinged on big trades and unusual wallet activity. | 8 |
 | [🧠 Research & Market Discovery](#research--market-discovery) | find and dig into markets and data worth watching. | 19 |
@@ -93,6 +93,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Best for:** reading odds from eight venues through one schema, without writing a client per venue.
   - **Team:** not publicly listed.
   - **Pricing:** free, no key or signup; fair use up to 50 requests a second per IP. Data under CC BY 4.0.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[Can I Bet In?](https://canibetin.com)**: Free US state-by-state map of where Kalshi, Polymarket, PredictIt, sportsbooks and online casinos are legal (sourced and dated), plus live Kalshi vs Polymarket vs PredictIt price comparison.
+  Prices refresh every 60 seconds. No account required.
+  - **Best for:** US traders checking where they can trade and which venue is cheaper.
+  - **Team:** Felix Trevelyan (solo, UK).
+  - **Pricing:** free.
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
@@ -301,6 +309,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Best for:** checking whether a model really beats the market price, misses included.
   - **Team:** NeuPortal.
   - **Pricing:** the ledger is free; data under CC BY 4.0 (DOI 10.5281/zenodo.24051884). Note: NeuPortal also sells AI trading agents; this entry covers the free ledger only.
+  - **Phase:** live.
+  - **Added:** Nov 2026 · **Reviewed:** Nov 2026
+
+- **[HalfPoint](https://halfpoint.tech/prediction-markets)**: Sports data API with a de-vigged, market-implied consensus probability per outcome, and each game's Kalshi market tickers and Polymarket CLOB token ids, to compare a venue's price with the consensus.
+  The Risk plan adds a bet-stop that lets market makers widen or pull quotes around scores. REST, SSE and an MCP server.
+  - **Best for:** checking a Kalshi or Polymarket sports price against a de-vigged market consensus for the same game.
+  - **Team:** HalfPoint (Switzerland).
+  - **Pricing:** from $49/mo after a 7-day trial (card required), or pay per request in USDC via x402 ([pricing](https://halfpoint.tech/pricing)).
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 

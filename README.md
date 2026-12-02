@@ -653,12 +653,11 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Added:** Oct 2026 · **Reviewed:** Oct 2026
 
 - **[18btc Odds Board](https://18btc.cc/tool/odds-board)**: Free read-only ladder of Polymarket's daily BTC and ETH above/below markets: implied probability of settling above each price level, current price position and implied median, plus the top 10 crypto events by 24h volume. No signup, no trading entry; data from Polymarket's public Gamma API, refreshed about every 10 minutes.
-  -  **Best for:** seeing at a glance what the market is pricing for today's BTC/ETH close before the day starts.
-  -   **Team:** not publicly listed.
-  -    **Pricing:** free.
-  -     **Phase:** live.
-  -  **Added:** Nov 2026 · **Reviewed:** Nov 2026
-  
+  - **Best for:** seeing at a glance what the market is pricing for today's BTC/ETH close before the day starts.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Nov 2026 — **Reviewed:** Nov 2026
 [↑ Back to top](#top)
 
 ---
